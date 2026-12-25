@@ -33,11 +33,15 @@ Before that I did industrial **computer vision** at Kevision Systems. B.Tech in 
 
 | | Project | Highlights |
 |:-:|---|---|
-| 📚 | **[Local Multi-Agent RAG](https://github.com/VijayJoshi17/multi_agent_rag_local)** | Privacy-first, fully local. **10+ agents** (LangGraph, Ollama, Qdrant); hybrid retrieval + cross-encoder reranking **+35% relevance**; **sub-2s** answers |
-| 🚗 | **[Drowsiness Detection (CNN)](https://github.com/VijayJoshi17/Drowsiness-Detection-System)** | **89.9% accuracy** on a custom dataset of facial posture and fatigue cues |
-| 🌪️ | **[Disaster Tweets Analysis](https://github.com/VijayJoshi17/Disaster-Tweets-Streamlit)** | Streamlit app comparing 5 ML models; Random Forest hits **98.52%** test accuracy |
-| 🧩 | **[Codebase Intelligence](https://github.com/VijayJoshi17/Codebase-Intelligence-App)** | Ask questions about any codebase, answered with context-aware RAG |
-| 🤖 | **[Autonomous Interview Platform](https://github.com/VijayJoshi17/autonomous-interview-platform)** | Interviews run end to end by AI agents |
+| 🧩 | **[Codebase Intelligence](https://github.com/VijayJoshi17/Codebase-Intelligence-App)** | Ask questions about any GitHub repo and get answers cited to the exact lines. GraphRAG over the call graph, tree-sitter chunking for **300+ languages**, change impact analysis and an **MCP server** for coding agents. Query expansion raised benchmark Hit@5 from **90% to 97%** |
+| 📚 | **[Agentic RAG](https://github.com/VijayJoshi17/multi_agent_rag_local)** | LangGraph agents that search documents and the web, analyse spreadsheets in a sandbox and **fact-check their own answers**. Hybrid retrieval (Qdrant + BM25) with cross-encoder reranking; runs on hosted models or offline with Ollama |
+| 🚗 | **[Driver Guard AI](https://github.com/VijayJoshi17/Drowsiness-Detection-System)** | Real-time driver monitoring with OpenCV and MediaPipe: detects eye closure, yawning and distraction, sounds alerts and builds a post-drive report |
+
+### 🌍 Open source
+
+- **[Lumen](https://github.com/holoviz/lumen)** (HoloViz): [DuckDB extension loading for sources](https://github.com/holoviz/lumen/pull/2508) and a [query result fix](https://github.com/holoviz/lumen/pull/2424)
+- **[BeeAI Framework](https://github.com/i-am-bee/beeai-framework)**: two OpenAPI tool fixes, for [request bodies](https://github.com/i-am-bee/beeai-framework/pull/2008) and [parameter descriptions](https://github.com/i-am-bee/beeai-framework/pull/2006)
+- **[Pratidhvani](https://github.com/svayatta/pratidhvani)**, voice cloning for Indian languages: [long-line synthesis](https://github.com/svayatta/pratidhvani/pull/67) and [Gurmukhi, Assamese and Odia letter support](https://github.com/svayatta/pratidhvani/pull/66)
 
 ### 🏆 Highlights
 
